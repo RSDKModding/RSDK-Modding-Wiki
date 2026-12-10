@@ -1,6 +1,6 @@
 # RSDKv3 Variables
 
-# Script
+## Script
 
 | Variable         | Description                                                                          |
 | ---------------- | ------------------------------------------------------------------------------------ |
@@ -15,7 +15,7 @@
 | **Object.Type**          | The object's type.                                               |
 | **Object.PropertyValue** | The object's subtype. Its purpose differs from object to object. |
 
-# Player
+## Player
 
 | Variable                 | Description                                                                                                                                  |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
